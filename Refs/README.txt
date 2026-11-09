@@ -1,2 +1,1 @@
-- The libraries for this folder must be downloaded separately on the LuaCsForBarotrauma github page.
-- If you have the Refs.zip file, you should extract it here.
+TODO get rid of this
