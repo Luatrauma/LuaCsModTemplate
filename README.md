@@ -5,12 +5,7 @@ Please see the [Luatrauma Docs](https://luatrauma.github.io/Luatrauma.Docs/cs/se
 
 Quick Start Steps:
 
-1. Download the Libraries file [luacsforbarotrauma_refs.zip](https://github.com/evilfactory/LuaCsForBarotrauma/releases) from latest release, unzip it, and place the contents in /Refs as shown below.
-
-- The libraries for this project must be downloaded separately. They can be found in the LuaCsForBarotrauma Steam Workshop
-folder under the subfolder "Publicized". Just copy the ones listed below into "/Refs".
-
-You need to edit the "Build.props" file: 
+1. Edit the "Build.props" file: 
 
 > <ModDeployDir>..\LUATRAMA_DEBUG_LOCALMODS_MYMODDIR\</ModDeployDir>
 
@@ -23,7 +18,6 @@ Replace "MyModName" with a valid assembly name, this should be similar to your m
 - Not include spaces.
 - Not include special characters, periods are allowed.
 - Use english characters.
-
 
 2. Set the executable directory for the Launch Configurations (Client, Server).
 
